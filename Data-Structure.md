@@ -2,9 +2,10 @@
 
 ## Overview
 
-- Google Firebase Firestore
-- No SQL
-- [Database Link](https://console.firebase.google.com/project/dev-knowledge-book/database)
+* Google Firebase Firestore
+* No SQL
+* [Database Link](https://console.firebase.google.com/project/dev-knowledge-book/database)
+* Cloud Firebase location: asia-northeast1
 
 ## Collections
 
