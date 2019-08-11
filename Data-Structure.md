@@ -8,8 +8,11 @@
 
 ## Collections
 
-- users
-- bookmarks
+* [users](#users)
+* [bookmarks](#bookmarks)
+	* [categories](#categories)
+	* [concepts](#concepts)
+	* [keywords](#keywords)
 
 ### users
 
@@ -33,15 +36,14 @@ Field | Type | Example
 ```title``` | ```string``` | ```"Perform simple and compound queries in Cloud Firestore  |  Firebase"```
 ```url``` | ```string``` | ```"https://firebase.google.com/docs/firestore/query-data/queries"```
 
-### keywords
+#### categories
 
 Field | Type | Example
 -- | -- | --
-```count``` | ```number``` | ```2```
-```relevance``` | ```number``` | ```0.767861```
-```text``` | ```string``` | ```"Android device"```
+```label``` | ```string``` | ```/technology and computing/operating systems```
+```score``` | ```number``` | ```0.767861```
 
-### concepts
+#### concepts
 
 Field | Type | Example
 -- | -- | --
@@ -49,9 +51,12 @@ Field | Type | Example
 ```relevance``` | ```number``` | ```0.767861```
 ```text``` | ```string``` | ```"Android device"```
 
-### categories
+#### keywords
 
 Field | Type | Example
 -- | -- | --
-```label``` | ```string``` | ```/technology and computing/operating systems```
-```score``` | ```number``` | ```0.767861```
+```count``` | ```number``` | ```2```
+```relevance``` | ```number``` | ```0.767861```
+```text``` | ```string``` | ```"Android device"```
+
+
