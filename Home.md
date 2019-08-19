@@ -1,5 +1,7 @@
 # Dev Knowledge Book
 
+[Trello Board](https://trello.com/b/UmbI13ci/dev-knowledge-book)
+
 ## Overview
 Web application for storing useful links relating to dev problems. Needs to be quick and easy to store a link/code.
 When storing a link the app will automatically apply filtering tags (using IBM Watson) to quickly query the database for information to past problems. Web front end with google chrome extension to quickly add links to the database.
