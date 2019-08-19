@@ -5,14 +5,14 @@ Web application for storing useful links relating to dev problems. Needs to be q
 When storing a link the app will automatically apply filtering tags (using IBM Watson) to quickly query the database for information to past problems. Web front end with google chrome extension to quickly add links to the database.
 
 ## Infrastructure
-- Backend Database
+- Backend Database ([Firebase Firestore](https://console.firebase.google.com/project/dev-knowledge-book/database/firestore/data~2Fbookmarks~2FdVkZ5jLDF3EaZsphGYHc))
 - Web API
-	- IBM Watson API
+	- IBM Watson ([Natural Language Understanding](https://cloud.ibm.com/services/natural-language-understanding/crn:v1:bluemix:public:natural-language-understanding:au-syd:a%2f856f87973c8b414dbd47e390e68d5d8d:e2db9a9f-8b74-4158-8793-3275d596d6e0::?paneId=manage))
 - Front End Web App (Vue)
 - Flutter Mobile App
 
 ## TODO
-- Find a suitable backend database type
+- Find a suitable backend database type **[Done]**
 	- Cloud
 	- SQL vs No SQL
 	- Pricing
