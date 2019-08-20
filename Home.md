@@ -26,6 +26,9 @@ When storing a link the app will automatically apply filtering tags (using IBM W
 
 ## Database
 
+## Learning Resourses
+
+* [codelabs](https://codelabs.developers.google.com/)
 
 ## References
 [IBM Watson Natural Language Processing](https://cloud.ibm.com/apidocs/natural-language-understanding#analyze-text-get)
