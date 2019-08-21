@@ -26,9 +26,10 @@ When storing a link the app will automatically apply filtering tags (using IBM W
 
 ## Database
 
-## Learning Resourses
+## Learning Resources
 
 * [codelabs](https://codelabs.developers.google.com/)
+* [Typescript Basics - Youtube](https://www.youtube.com/watch?v=YPShu0H3RbM&list=PLqq-6Pq4lTTanfgsbnFzfWUhhAz3tIezU)
 
 ## References
 [IBM Watson Natural Language Processing](https://cloud.ibm.com/apidocs/natural-language-understanding#analyze-text-get)
