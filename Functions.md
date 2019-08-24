@@ -16,7 +16,7 @@ Navigate to Project [Settings/Service accounts/Firebase Admin SDK](https://conso
 Set the environment variable GOOGLE_APPLICATION_CREDENTIALS to the file path of the JSON file that contains your generated  private key 
 
 ```
-$env:GOOGLE_APPLICATION_CREDENTIALS="C:\Users\username\Downloads\service-account-file.json"
+$env:GOOGLE_APPLICATION_CREDENTIALS="<PathToGeneratedPrivateKey>"
 ```
 
 In your firebase functions ```index.ts``` file initialise the admin sdk.
