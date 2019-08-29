@@ -35,3 +35,6 @@ admin.initializeApp({
 ## Useful links
 
 * [Cloud firestore REST api](https://firebase.google.com/docs/firestore/use-rest-api)
+* [IBM Cloud Object Storage - Node.js SDK](https://www.npmjs.com/package/ibm-cos-sdk)
+* [IBM Cloud Docs - Cloud Object Storage](https://cloud.ibm.com/docs/infrastructure/cloud-object-storage-infrastructure?topic=cloud-object-storage-infrastructure-using-node-js)
+
