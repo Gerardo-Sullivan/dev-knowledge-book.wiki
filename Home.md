@@ -8,6 +8,7 @@ When storing a link the app will automatically apply filtering tags (using IBM W
 
 ## Infrastructure
 - Backend Database ([Firebase Firestore](https://console.firebase.google.com/project/dev-knowledge-book/database/firestore/data~2Fbookmarks~2FdVkZ5jLDF3EaZsphGYHc))
+	- [.NET sdk](https://github.com/googleapis/google-cloud-dotnet)
 - Web API
 	- IBM Watson ([Natural Language Understanding](https://cloud.ibm.com/services/natural-language-understanding/crn:v1:bluemix:public:natural-language-understanding:au-syd:a%2f856f87973c8b414dbd47e390e68d5d8d:e2db9a9f-8b74-4158-8793-3275d596d6e0::?paneId=manage))
 	- [.NET sdk](https://github.com/watson-developer-cloud/dotnet-standard-sdk) 
