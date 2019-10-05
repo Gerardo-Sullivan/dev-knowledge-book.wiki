@@ -12,8 +12,11 @@ When storing a link the app will automatically apply filtering tags (using IBM W
 	- [Firestore C# Data model](https://jskeet.github.io/google-cloud-dotnet/docs/Google.Cloud.Firestore.Data/datamodel.html)
 - Web API
 	- IBM Watson ([Natural Language Understanding](https://cloud.ibm.com/services/natural-language-understanding/crn:v1:bluemix:public:natural-language-understanding:au-syd:a%2f856f87973c8b414dbd47e390e68d5d8d:e2db9a9f-8b74-4158-8793-3275d596d6e0::?paneId=manage))
-	- [.NET sdk](https://github.com/watson-developer-cloud/dotnet-standard-sdk) 
-- Front End Web App (Vue)
+	- [IBM .NET sdk](https://github.com/watson-developer-cloud/dotnet-standard-sdk) 
+	- .NET core Web API
+	- [Azure resource](https://portal.azure.com/?quickstart=true#@gjsullivanhotmail.onmicrosoft.com/resource/subscriptions/43e68621-d060-4d21-bc38-76791bc323c9/resourcegroups/dev-knowledgebase/providers/Microsoft.Web/sites/devknowledgebase/appServices)
+- Front End Web App (Vue/React)
+- Google chrome extension
 - Flutter Mobile App
 
 ## TODO
