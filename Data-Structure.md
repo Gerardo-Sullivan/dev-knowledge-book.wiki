@@ -49,7 +49,7 @@ Field | Type | Example
 
 Field | Type | Example
 -- | -- | --
-```dbpedia_resource``` | ```string``` | ```"http://dbpedia.org/resource/Environment_variable"```
+```dbpediaResource``` | ```string``` | ```"http://dbpedia.org/resource/Environment_variable"```
 ```relevance``` | ```number``` | ```0.767861```
 ```text``` | ```string``` | ```"Android device"```
 
