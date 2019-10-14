@@ -14,3 +14,6 @@ Set the environment variable GOOGLE_APPLICATION_CREDENTIALS to the file path of 
 ```
 $env:GOOGLE_APPLICATION_CREDENTIALS="<PathToGeneratedPrivateKey>"
 ```
+## References
+
+* [Swagger for ASP .Net core](https://docs.microsoft.com/en-us/aspnet/core/tutorials/getting-started-with-swashbuckle?view=aspnetcore-3.0&tabs=visual-studio)
